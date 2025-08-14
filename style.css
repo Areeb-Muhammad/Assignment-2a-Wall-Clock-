@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+
+.card{
+
+    height: 550px;
+    width: 450px;
+    background-color: black;
+    position: relative;
+    top: 0px;
+    left: 400px;
+
+}
+
+.inv_comma1{
+    color: white;
+    font-size: 35px;
+    position: relative;
+    top: 15px;
+    left: 15px;
+ 
+
+}
+
+.inv_comma2{
+    color: white;
+    font-size: 35px;
+    position: relative;
+    bottom: -180px;
+    left: 410px;
+    
+  
+
+}
+
+.heading{
+    color: white;
+    text-align: center;
+    font-family: "Sora", sans-serif;
+    position: relative;
+    top: 95px;
+    font-size: 25px;
+}
+
+.subheading{
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    top: 77px;
+    font-size: 17px;
+    letter-spacing: 1.1px;
+    font-weight: lighter;
+}
+
+.para{
+    color: white;
+    position: relative;
+    top: 55px;
+    text-align: center;
+    padding-left: 15px;
+    padding-right: 15px;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+    color: grey;
+}
